@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard - DineEase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="profile-bg" onload="loadAdminDashboard()">
+
+<header>
+    <h1>DineEase Admin Panel</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="profile.html">Profile</a>
+        <a href="restaurants.html">Restaurants</a>
+        <a href="logout.html" id="logoutLink" style="display:none;">Logout</a>
+    </nav>
+</header>
+
+<section class="profile-banner">
+    <h2>Admin Dashboard</h2>
+    <p>Monitor users, orders, bookings, reviews and favorites.</p>
+</section>
+
+<div class="admin-container">
+
+    <h2 class="admin-title">Dashboard Analytics</h2>
+
+    <div class="admin-analytics">
+
+        <div class="admin-card">
+            <h2 id="adminUsers">0</h2>
+            <p>Total Users</p>
+        </div>
+
+        <div class="admin-card">
+            <h2 id="adminOrders">0</h2>
+            <p>Total Orders</p>
+        </div>
+
+        <div class="admin-card">
+            <h2 id="adminBookings">0</h2>
+            <p>Total Bookings</p>
+        </div>
+
+        <div class="admin-card">
+            <h2 id="adminReviews">0</h2>
+            <p>Total Reviews</p>
+        </div>
+
+        <div class="admin-card">
+            <h2 id="adminFavorites">0</h2>
+            <p>Total Favorites</p>
+        </div>
+
+    </div>
+
+    <h2 class="admin-title">Recent Orders</h2>
+    <ul id="adminOrderList"></ul>
+
+    <h2 class="admin-title">Recent Bookings</h2>
+    <ul id="adminBookingList"></ul>
+
+    <h2 class="admin-title">Recent Reviews</h2>
+    <ul id="adminReviewList"></ul>
+
+    <h2 class="admin-title">Favorite Restaurants</h2>
+    <ul id="adminFavoriteList"></ul>
+
+</div>
+
+<footer>
+    <div class="footer-container">
+
+        <div class="footer-section">
+            <h3>DineEase</h3>
+            <p>
+                Discover restaurants, pre-order meals,
+                and reserve tables easily.
+            </p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="profile.html">Profile</a>
+        </div>
+
+        <div class="footer-section">
+            <h3>Admin</h3>
+            <p>Manage orders and monitor platform activity.</p>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="footer-bottom">
+        © 2026 DineEase. All Rights Reserved.
+    </p>
+</footer>
+
+<script src="script.js"></script>
+<script type="module" src="firebase.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cart - DineEase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="menu-bg">
+
+<header>
+    <h1>DineEase</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="restaurants.html">Restaurants</a>
+        <a href="cart.html">Cart</a>
+        <a href="profile.html">Profile</a>
+        <button onclick="toggleDarkMode()" class="dark-btn">
+           🌙
+       </button>
+        <a href="logout.html" id="logoutLink" style="display:none;">Logout</a>
+    </nav>
+</header>
+
+<section class="menu-hero">
+    <h2>My Cart</h2>
+    <p>Review your selected food items before checkout.</p>
+</section>
+
+<div class="cart-container">
+    <div id="cartItems"></div>
+
+    <div class="cart-summary">
+        <h2>Total: <span id="cartTotal">₹0</span></h2>
+
+        <button onclick="checkoutCart()">
+            Proceed to Checkout
+        </button>
+        <button onclick="clearCart()" class="clear-btn">
+            Clear Cart
+        </button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

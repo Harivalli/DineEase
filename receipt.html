@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Receipt - DineEase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="receipt-bg" onload="loadReceipt()">
+
+<header>
+
+    <h1>DineEase</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="restaurants.html">Restaurants</a>
+        <a href="profile.html">Profile</a>
+        <button onclick="toggleDarkMode()" class="dark-btn">
+           🌙
+       </button>
+    </nav>
+
+</header>
+
+<div class="receipt-container">
+
+    <div class="receipt-card">
+
+        <h2>Order Confirmation</h2>
+
+        <p class="success-msg">
+            ✅ Your order has been placed successfully!
+        </p>
+
+        <hr>
+
+        <div class="receipt-details">
+
+            <p>
+                <b>Customer Name:</b>
+                <span id="receiptName"></span>
+            </p>
+
+            <p>
+                <b>Restaurant:</b>
+                <span id="receiptRestaurant"></span>
+            </p>
+
+            <p>
+                <b>Food Item:</b>
+                <span id="receiptFood"></span>
+            </p>
+
+            <p>
+                <b>Total Amount:</b>
+                <span id="receiptAmount"></span>
+            </p>
+
+            <p>
+                <b>Booking ID:</b>
+                <span id="receiptId"></span>
+            </p>
+
+            <p>
+                <b>Status:</b>
+                <span class="status">Confirmed</span>
+            </p>
+
+        </div>
+
+        <button onclick="window.location.href='profile.html'">
+            Go To Profile
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-section">
+
+            <h3>DineEase</h3>
+
+            <p>
+                Discover restaurants, pre-order meals,
+                and reserve tables easily.
+            </p>
+
+        </div>
+
+        <div class="footer-section">
+
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="profile.html">Profile</a>
+
+        </div>
+
+        <div class="footer-section">
+
+            <h3>Contact</h3>
+
+            <p>Email: support@dineease.com</p>
+
+            <p>Phone: +91 9876543210</p>
+
+            <p>Location: Hyderabad, India</p>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="footer-bottom">
+        © 2026 DineEase. All Rights Reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>

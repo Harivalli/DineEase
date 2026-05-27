@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment - DineEase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="receipt-bg">
+
+<header>
+    <h1>DineEase</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="restaurants.html">Restaurants</a>
+        <a href="cart.html">Cart</a>
+        <a href="profile.html">Profile</a>
+        <button onclick="toggleDarkMode()" class="dark-btn">
+           🌙
+       </button>
+        <a href="logout.html" id="logoutLink" style="display:none;">Logout</a>
+    </nav>
+</header>
+
+<section class="menu-hero">
+    <h2>Payment</h2>
+    <p>Complete your payment securely to confirm your order.</p>
+</section>
+
+<div class="payment-container">
+
+    <div class="payment-card">
+
+        <h2>Payment Details</h2>
+
+        <p class="payment-total">
+            Amount to Pay: <span id="paymentAmount">₹0</span>
+        </p>
+
+        <label>Select Payment Method</label>
+
+        <select id="paymentMethod">
+            <option value="">Choose payment method</option>
+            <option value="UPI">UPI</option>
+            <option value="Debit Card">Debit Card</option>
+            <option value="Credit Card">Credit Card</option>
+            <option value="Cash on Arrival">Cash on Arrival</option>
+        </select>
+
+        <input type="text" id="paymentName" placeholder="Name on Payment">
+
+        <input type="text" id="paymentRef" placeholder="UPI ID / Card Last 4 Digits">
+
+        <button onclick="completePayment()">
+            Pay Now
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+<script type="module" src="firebase.js"></script>
+</body>
+</html>

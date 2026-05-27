@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile - DineEase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="loadProfile()">
+
+<header>
+    <h1>DineEase</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="restaurants.html">Restaurants</a>
+        <a href="cart.html">Cart</a>
+
+        <button onclick="toggleDarkMode()" class="dark-btn">🌙</button>
+
+        <a href="logout.html" id="logoutLink">Logout</a>
+    </nav>
+</header>
+
+<section class="profile-top">
+    <div class="profile-user">
+        <h1 id="userName">User Name</h1>
+        <p>
+            <span id="userPhone">Phone</span>
+            •
+            <span id="userEmail">Email</span>
+        </p>
+    </div>
+
+    <button class="edit-btn" onclick="editProfile()">EDIT PROFILE</button>
+</section>
+
+<div class="profile-layout">
+
+    <div class="sidebar">
+        <div class="menu-item active" onclick="showSection('orders')">📦 Orders</div>
+        <div class="menu-item" onclick="showSection('favorites')">❤️ Favorites</div>
+        <div class="menu-item" onclick="showSection('bookings')">🍽 Bookings</div>
+        <div class="menu-item" onclick="showSection('reviews')">⭐ Reviews</div>
+    </div>
+
+    <div class="content-area">
+
+        <div id="ordersSection">
+            <h2>Past Orders</h2>
+
+            <div class="overview-cards">
+                <div class="overview-card">
+                    <h3 id="totalOrders">0</h3>
+                    <p>Orders</p>
+                </div>
+
+                <div class="overview-card">
+                    <h3 id="totalBookings">0</h3>
+                    <p>Bookings</p>
+                </div>
+
+                <div class="overview-card">
+                    <h3 id="totalReviews">0</h3>
+                    <p>Reviews</p>
+                </div>
+
+                <div class="overview-card">
+                    <h3 id="totalFavorites">0</h3>
+                    <p>Favorites</p>
+                </div>
+            </div>
+
+            <ul id="ordersList"></ul>
+        </div>
+
+        <div id="favoritesSection" style="display:none;">
+            <h2>Favorite Restaurants</h2>
+            <ul id="favoriteList"></ul>
+        </div>
+
+        <div id="bookingsSection" style="display:none;">
+            <h2>My Bookings</h2>
+            <ul id="bookingList"></ul>
+        </div>
+
+        <div id="reviewsSection" style="display:none;">
+            <h2>My Reviews</h2>
+            <ul id="reviewList"></ul>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <div class="footer-container">
+
+        <div class="footer-section">
+            <h3>DineEase</h3>
+            <p>Discover restaurants, reserve tables, and pre-order meals with ease.</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="restaurants.html">Restaurants</a>
+        </div>
+
+        <div class="footer-section">
+            <h3>Contact</h3>
+            <p>Email: support@dineease.com</p>
+            <p>Phone: +91 9876543210</p>
+        </div>
+
+    </div>
+</footer>
+
+<script src="script.js"></script>
+<script type="module" src="firebase.js"></script>
+
+</body>
+</html>
